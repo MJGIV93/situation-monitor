@@ -728,3 +728,6 @@
 {"t":"2026-12-27T20:03:39.269Z","event":"schedule","ms":14219,"ran":53,"adapters":54,"readings":55,"national":35,"home":33,"failed":["vix","sp500","ust10","defense-stocks","pizza"]}
 {"t":"2026-12-27T23:49:08.225Z","event":"schedule","ms":12529,"ran":54,"adapters":54,"readings":55,"national":35,"home":26,"failed":["vix","sp500","ust10","defense-stocks","pizza"]}
 {"t":"2026-12-28T03:27:52.202Z","event":"schedule","ms":11567,"ran":53,"adapters":54,"readings":55,"national":35,"home":51,"failed":["vix","sp500","ust10","defense-stocks","pizza","status-m365"]}
+{"t":"2026-12-28T12:17:04.594Z","event":"schedule","ms":34639,"ran":54,"adapters":54,"readings":55,"national":33,"home":51,"failed":["vix","sp500","ust10","defense-stocks","pizza"]}
+{"t":"2026-12-28T22:45:51.072Z","event":"schedule","ms":13458,"ran":54,"adapters":54,"readings":55,"national":5,"home":84,"failed":["vix","sp500","ust10","defense-stocks","pizza"]}
+{"t":"2026-12-29T04:28:05.574Z","event":"schedule","ms":12923,"ran":53,"adapters":54,"readings":55,"national":4,"home":37,"failed":["vix","sp500","ust10","defense-stocks","pizza"]}
